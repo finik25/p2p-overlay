@@ -1,0 +1,14 @@
+[lab]
+scheme = "multi-seed"
+N = 15
+base_port = 9201
+start_interval_ms = 25
+control_lookups = 10
+pair_seed = 52202
+
+[stand]
+control_lookups = 30
+probes_per_round = 20
+readiness_window_s = 10
+readiness_deadline_s = 65
+max_attempts = 3

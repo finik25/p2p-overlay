@@ -1,0 +1,641 @@
+{
+  "status": "passed",
+  "scheme": "star",
+  "fault": "relay",
+  "N": 15,
+  "k": 3,
+  "ALPHA": 3,
+  "R": 3,
+  "start_order": [
+    {
+      "event": "ready",
+      "pid": 3556,
+      "port": 20401,
+      "node_id": "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e",
+      "index": 0,
+      "elapsed_s": 0.8401195000042208,
+      "config": "configs/pilot-01.toml",
+      "seeds": []
+    },
+    {
+      "event": "ready",
+      "pid": 6248,
+      "port": 20402,
+      "node_id": "13de1d47138744141ae752fed7dbc98926f99c1f537b8cd66b27242ecf610724",
+      "index": 1,
+      "elapsed_s": 1.708601800026372,
+      "config": "configs/pilot-02.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    },
+    {
+      "event": "ready",
+      "pid": 21688,
+      "port": 20403,
+      "node_id": "992eb219690f18023280dc44ff73b7819acbdeca4d60e3b9d953616983c73516",
+      "index": 2,
+      "elapsed_s": 2.6636237000348046,
+      "config": "configs/pilot-03.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    },
+    {
+      "event": "ready",
+      "pid": 6356,
+      "port": 20404,
+      "node_id": "f51e05d6cc614d53a6787ddf4cbc191f69880996a9a043af006631b7b3b27084",
+      "index": 3,
+      "elapsed_s": 3.5902975000208244,
+      "config": "configs/pilot-04.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    },
+    {
+      "event": "ready",
+      "pid": 7180,
+      "port": 20405,
+      "node_id": "75c5b2a13bd9c4a8a7a6e42cd998b0e7bc94e51078cd8a062eed23873ca49739",
+      "index": 4,
+      "elapsed_s": 4.533561700023711,
+      "config": "configs/pilot-05.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    },
+    {
+      "event": "ready",
+      "pid": 20244,
+      "port": 20406,
+      "node_id": "7933618829cda276f1d397124fcb4f2937d7d5b679adc13d9718561d79859ec4",
+      "index": 5,
+      "elapsed_s": 5.528028400032781,
+      "config": "configs/pilot-06.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    },
+    {
+      "event": "ready",
+      "pid": 9404,
+      "port": 20407,
+      "node_id": "946425b94461b7edd7dbaaebd733f65f3e6eae65bc2ddeefb19492e341ead784",
+      "index": 6,
+      "elapsed_s": 6.531036300002597,
+      "config": "configs/pilot-07.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    },
+    {
+      "event": "ready",
+      "pid": 2008,
+      "port": 20408,
+      "node_id": "b449632d984e02880d78720fb5930ffc3289f95fe271cdbd45e47f281b7d0659",
+      "index": 7,
+      "elapsed_s": 7.586958300031256,
+      "config": "configs/pilot-08.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    },
+    {
+      "event": "ready",
+      "pid": 5316,
+      "port": 20409,
+      "node_id": "0cf6006cf2e232c7a109bb35c8a9a9088621d69d47da42eaf452949ec7644835",
+      "index": 8,
+      "elapsed_s": 8.652576800028328,
+      "config": "configs/pilot-09.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    },
+    {
+      "event": "ready",
+      "pid": 22500,
+      "port": 20410,
+      "node_id": "c74ad0a965d13a3303bf8a4517a54826aa186719d14fdb0883fb9811a6e21e5e",
+      "index": 9,
+      "elapsed_s": 9.641395199985709,
+      "config": "configs/pilot-10.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    },
+    {
+      "event": "ready",
+      "pid": 12772,
+      "port": 20411,
+      "node_id": "7b0d6797b671b1e0d98487801c6c74e134049c0d06b840b747ac206d799ee72f",
+      "index": 10,
+      "elapsed_s": 10.609964100003708,
+      "config": "configs/pilot-11.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    },
+    {
+      "event": "ready",
+      "pid": 18928,
+      "port": 20412,
+      "node_id": "7f999a5b8563fbf6c09e581d04bb9dc3f6c42f16a76913107de70cbcdc734e28",
+      "index": 11,
+      "elapsed_s": 11.577194200013764,
+      "config": "configs/pilot-12.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    },
+    {
+      "event": "ready",
+      "pid": 13820,
+      "port": 20413,
+      "node_id": "87209c016cdc1f6918209074d0b8468eddc23200890a954595c03b4777528951",
+      "index": 12,
+      "elapsed_s": 12.653258399979677,
+      "config": "configs/pilot-13.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    },
+    {
+      "event": "ready",
+      "pid": 18652,
+      "port": 20414,
+      "node_id": "de1ce19cc93e6d58838c86392aece6839ae3f8ca2761448b06379a8ac0d717d1",
+      "index": 13,
+      "elapsed_s": 13.693535300029907,
+      "config": "configs/pilot-14.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    },
+    {
+      "event": "ready",
+      "pid": 6004,
+      "port": 20415,
+      "node_id": "b9b0c2064d1558a5c22cd94aec46d866e11fb10c9b94933ddb305c343badd3a7",
+      "index": 14,
+      "elapsed_s": 14.785334300016984,
+      "config": "configs/pilot-15.toml",
+      "seeds": [
+        "11c674433046b4dbcffa83b1ae002bc74c062046d2ab6a2ec9d40f2396e0417e"
+      ]
+    }
+  ],
+  "settings": {
+    "lab": {
+      "scheme": "star",
+      "N": 15,
+      "base_port": 9201,
+      "start_interval_ms": 25,
+      "control_lookups": 10,
+      "pair_seed": 52203
+    },
+    "stand": {
+      "control_lookups": 30,
+      "probes_per_round": 20,
+      "readiness_window_s": 10,
+      "readiness_deadline_s": 65,
+      "max_attempts": 3
+    }
+  },
+  "python": "3.13.1",
+  "openssl": "OpenSSL 3.0.15 3 Sep 2024",
+  "source_sha256": "b189c3c2a569f77cf21725303f59578aaac7dd7e0b560d6ecfefcec87827e5d1",
+  "started_utc": "2026-12-17T21:08:03.980604+00:00",
+  "readiness": {
+    "elapsed_s": 28.417199000017717,
+    "rounds": 2,
+    "last_successes": [
+      20,
+      20
+    ],
+    "window": [
+      {
+        "elapsed_s": 18.064270700037014,
+        "total": 126,
+        "per_node": [
+          8,
+          8,
+          10,
+          8,
+          8,
+          9,
+          10,
+          10,
+          8,
+          8,
+          9,
+          8,
+          7,
+          6,
+          9
+        ]
+      },
+      {
+        "elapsed_s": 19.110326800029725,
+        "total": 126,
+        "per_node": [
+          8,
+          8,
+          10,
+          8,
+          8,
+          9,
+          10,
+          10,
+          8,
+          8,
+          9,
+          8,
+          7,
+          6,
+          9
+        ]
+      },
+      {
+        "elapsed_s": 20.136837500031106,
+        "total": 126,
+        "per_node": [
+          8,
+          8,
+          10,
+          8,
+          8,
+          9,
+          10,
+          10,
+          8,
+          8,
+          9,
+          8,
+          7,
+          6,
+          9
+        ]
+      },
+      {
+        "elapsed_s": 21.17006199999014,
+        "total": 126,
+        "per_node": [
+          8,
+          8,
+          10,
+          8,
+          8,
+          9,
+          10,
+          10,
+          8,
+          8,
+          9,
+          8,
+          7,
+          6,
+          9
+        ]
+      },
+      {
+        "elapsed_s": 22.204718700028025,
+        "total": 126,
+        "per_node": [
+          8,
+          8,
+          10,
+          8,
+          8,
+          9,
+          10,
+          10,
+          8,
+          8,
+          9,
+          8,
+          7,
+          6,
+          9
+        ]
+      },
+      {
+        "elapsed_s": 23.254239000030793,
+        "total": 126,
+        "per_node": [
+          8,
+          8,
+          10,
+          8,
+          8,
+          9,
+          10,
+          10,
+          8,
+          8,
+          9,
+          8,
+          7,
+          6,
+          9
+        ]
+      },
+      {
+        "elapsed_s": 24.291195900004823,
+        "total": 126,
+        "per_node": [
+          8,
+          8,
+          10,
+          8,
+          8,
+          9,
+          10,
+          10,
+          8,
+          8,
+          9,
+          8,
+          7,
+          6,
+          9
+        ]
+      },
+      {
+        "elapsed_s": 25.31522719998611,
+        "total": 126,
+        "per_node": [
+          8,
+          8,
+          10,
+          8,
+          8,
+          9,
+          10,
+          10,
+          8,
+          8,
+          9,
+          8,
+          7,
+          6,
+          9
+        ]
+      },
+      {
+        "elapsed_s": 26.35549450002145,
+        "total": 126,
+        "per_node": [
+          8,
+          8,
+          10,
+          8,
+          8,
+          9,
+          10,
+          10,
+          8,
+          8,
+          9,
+          8,
+          7,
+          6,
+          9
+        ]
+      },
+      {
+        "elapsed_s": 27.394498899986502,
+        "total": 126,
+        "per_node": [
+          8,
+          8,
+          10,
+          8,
+          8,
+          9,
+          10,
+          10,
+          8,
+          8,
+          9,
+          8,
+          7,
+          6,
+          9
+        ]
+      },
+      {
+        "elapsed_s": 28.417181900003925,
+        "total": 126,
+        "per_node": [
+          8,
+          8,
+          10,
+          8,
+          8,
+          9,
+          10,
+          10,
+          8,
+          8,
+          9,
+          8,
+          7,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  "incomplete": 15,
+  "control": {
+    "attempts": 30,
+    "multihop": 30,
+    "skipped_known": 32
+  },
+  "injection": {
+    "type": "relay",
+    "victim": "de1ce19cc93e6d58838c86392aece6839ae3f8ca2761448b06379a8ac0d717d1",
+    "stop": {
+      "pid": 18652,
+      "port": 20414,
+      "utc": "2026-12-17T21:08:36.574574+00:00"
+    },
+    "held": {
+      "time": "2026-12-17T21:08:36.573685+00:00",
+      "monotonic_ns": 338013923540400,
+      "level": "INFO",
+      "node_id": "0cf6006cf2e2",
+      "event": "ack_held",
+      "direction": "local",
+      "tunnel_id": "a271c1def1728179b9f74b6a8c00f7f5"
+    },
+    "recovery_ms": 830.1017999765463,
+    "observed_detection_ms": 59.41799998981878,
+    "delivery": {
+      "message_id": "767db0d8ee85cdb2e86b30074b960d53",
+      "session_id": "ea5c40b64f503f7dfaa9f69426160579",
+      "tunnel_id": "ec730bbbac0124ac89b2e57aa72b638f",
+      "status": "duplicate",
+      "attempt": 2
+    },
+    "replacement": {
+      "time": "2026-12-17T21:08:37.235409+00:00",
+      "monotonic_ns": 338014585265200,
+      "level": "INFO",
+      "node_id": "b9b0c2064d15",
+      "event": "tunnel_state",
+      "direction": "local",
+      "tunnel_id": "ec730bbbac0124ac89b2e57aa72b638f",
+      "route": [
+        "b9b0c2064d1558a5c22cd94aec46d866e11fb10c9b94933ddb305c343badd3a7",
+        "f51e05d6cc614d53a6787ddf4cbc191f69880996a9a043af006631b7b3b27084",
+        "992eb219690f18023280dc44ff73b7819acbdeca4d60e3b9d953616983c73516",
+        "13de1d47138744141ae752fed7dbc98926f99c1f537b8cd66b27242ecf610724",
+        "0cf6006cf2e232c7a109bb35c8a9a9088621d69d47da42eaf452949ec7644835"
+      ],
+      "index": 0,
+      "state": "ACTIVE",
+      "expires_at": 1797541837143,
+      "max_hops": 6,
+      "reason": "path_confirmed"
+    },
+    "states": [
+      {
+        "time": "2026-12-17T21:08:36.385052+00:00",
+        "monotonic_ns": 338013734908200,
+        "level": "INFO",
+        "node_id": "b9b0c2064d15",
+        "event": "tunnel_state",
+        "direction": "local",
+        "tunnel_id": "a271c1def1728179b9f74b6a8c00f7f5",
+        "route": [
+          "b9b0c2064d1558a5c22cd94aec46d866e11fb10c9b94933ddb305c343badd3a7",
+          "f51e05d6cc614d53a6787ddf4cbc191f69880996a9a043af006631b7b3b27084",
+          "de1ce19cc93e6d58838c86392aece6839ae3f8ca2761448b06379a8ac0d717d1",
+          "946425b94461b7edd7dbaaebd733f65f3e6eae65bc2ddeefb19492e341ead784",
+          "0cf6006cf2e232c7a109bb35c8a9a9088621d69d47da42eaf452949ec7644835"
+        ],
+        "index": 0,
+        "state": "BUILDING",
+        "expires_at": 1797541836385,
+        "max_hops": 6,
+        "reason": "build_started"
+      },
+      {
+        "time": "2026-12-17T21:08:36.470298+00:00",
+        "monotonic_ns": 338013820156400,
+        "level": "INFO",
+        "node_id": "b9b0c2064d15",
+        "event": "tunnel_state",
+        "direction": "local",
+        "tunnel_id": "a271c1def1728179b9f74b6a8c00f7f5",
+        "route": [
+          "b9b0c2064d1558a5c22cd94aec46d866e11fb10c9b94933ddb305c343badd3a7",
+          "f51e05d6cc614d53a6787ddf4cbc191f69880996a9a043af006631b7b3b27084",
+          "de1ce19cc93e6d58838c86392aece6839ae3f8ca2761448b06379a8ac0d717d1",
+          "946425b94461b7edd7dbaaebd733f65f3e6eae65bc2ddeefb19492e341ead784",
+          "0cf6006cf2e232c7a109bb35c8a9a9088621d69d47da42eaf452949ec7644835"
+        ],
+        "index": 0,
+        "state": "ACTIVE",
+        "expires_at": 1797541836385,
+        "max_hops": 6,
+        "reason": "path_confirmed"
+      },
+      {
+        "time": "2026-12-17T21:08:36.582828+00:00",
+        "monotonic_ns": 338013932699200,
+        "level": "INFO",
+        "node_id": "b9b0c2064d15",
+        "event": "tunnel_state",
+        "direction": "local",
+        "tunnel_id": "a271c1def1728179b9f74b6a8c00f7f5",
+        "route": [
+          "b9b0c2064d1558a5c22cd94aec46d866e11fb10c9b94933ddb305c343badd3a7",
+          "f51e05d6cc614d53a6787ddf4cbc191f69880996a9a043af006631b7b3b27084",
+          "de1ce19cc93e6d58838c86392aece6839ae3f8ca2761448b06379a8ac0d717d1",
+          "946425b94461b7edd7dbaaebd733f65f3e6eae65bc2ddeefb19492e341ead784",
+          "0cf6006cf2e232c7a109bb35c8a9a9088621d69d47da42eaf452949ec7644835"
+        ],
+        "index": 0,
+        "state": "DEGRADED",
+        "expires_at": 1797541836385,
+        "max_hops": 6,
+        "reason": "HOP_FAILED"
+      },
+      {
+        "time": "2026-12-17T21:08:36.582995+00:00",
+        "monotonic_ns": 338013932855500,
+        "level": "INFO",
+        "node_id": "b9b0c2064d15",
+        "event": "tunnel_state",
+        "direction": "local",
+        "tunnel_id": "a271c1def1728179b9f74b6a8c00f7f5",
+        "route": [
+          "b9b0c2064d1558a5c22cd94aec46d866e11fb10c9b94933ddb305c343badd3a7",
+          "f51e05d6cc614d53a6787ddf4cbc191f69880996a9a043af006631b7b3b27084",
+          "de1ce19cc93e6d58838c86392aece6839ae3f8ca2761448b06379a8ac0d717d1",
+          "946425b94461b7edd7dbaaebd733f65f3e6eae65bc2ddeefb19492e341ead784",
+          "0cf6006cf2e232c7a109bb35c8a9a9088621d69d47da42eaf452949ec7644835"
+        ],
+        "index": 0,
+        "state": "CLOSING",
+        "expires_at": 1797541836385,
+        "max_hops": 6,
+        "reason": "HOP_FAILED"
+      },
+      {
+        "time": "2026-12-17T21:08:36.585035+00:00",
+        "monotonic_ns": 338013934893000,
+        "level": "INFO",
+        "node_id": "b9b0c2064d15",
+        "event": "tunnel_state",
+        "direction": "local",
+        "tunnel_id": "a271c1def1728179b9f74b6a8c00f7f5",
+        "route": [
+          "b9b0c2064d1558a5c22cd94aec46d866e11fb10c9b94933ddb305c343badd3a7",
+          "f51e05d6cc614d53a6787ddf4cbc191f69880996a9a043af006631b7b3b27084",
+          "de1ce19cc93e6d58838c86392aece6839ae3f8ca2761448b06379a8ac0d717d1",
+          "946425b94461b7edd7dbaaebd733f65f3e6eae65bc2ddeefb19492e341ead784",
+          "0cf6006cf2e232c7a109bb35c8a9a9088621d69d47da42eaf452949ec7644835"
+        ],
+        "index": 0,
+        "state": "DEAD",
+        "expires_at": 1797541836385,
+        "max_hops": 6,
+        "reason": "HOP_FAILED"
+      }
+    ],
+    "rebuild": {
+      "time": "2026-12-17T21:08:37.235545+00:00",
+      "monotonic_ns": 338014585399900,
+      "level": "INFO",
+      "node_id": "b9b0c2064d15",
+      "event": "tunnel_rebuilt",
+      "direction": "local",
+      "tunnel_id": "a271c1def1728179b9f74b6a8c00f7f5",
+      "replacement_id": "ec730bbbac0124ac89b2e57aa72b638f"
+    }
+  },
+  "exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+  ],
+  "cleanup_ok": true,
+  "cleanup_errors": []
+}

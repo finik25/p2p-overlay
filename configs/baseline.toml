@@ -1,0 +1,7 @@
+[app]
+files_enabled = false
+chunk_bytes = 49152
+max_file_bytes = 67108864
+incomplete_timeout_s = 120
+temp_quota_bytes = 134217728
+max_active_files = 8

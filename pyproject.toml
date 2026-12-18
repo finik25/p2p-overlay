@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "p2p-overlay"
+version = "0.1.0"
+description = "Local P2P overlay coursework prototype"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["cbor2==5.9.0", "cryptography==46.0.6", "matplotlib==3.10.8"]
+
+[project.optional-dependencies]
+test = ["pytest==8.4.2"]
+dev = ["ruff==0.14.10"]
+
+[project.scripts]
+overlay = "overlay.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"
+filterwarnings = ["error::ResourceWarning"]
+
+[tool.overlay.reference-environment]
+python = "CPython 3.13.1"
+openssl = "3.0.15"
+platform = "Windows x86-64"

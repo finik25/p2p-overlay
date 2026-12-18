@@ -1,0 +1,5 @@
+# The experiment fingerprints the checked-out source and profile bytes.
+/main.py -text
+/lab/*.py -text
+/src/**/*.py -text
+/configs/star.toml -text

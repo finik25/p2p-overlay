@@ -1,0 +1,7 @@
+# Проверка I11, 7 декабря 2026 года
+
+Windows, CPython 3.13.1. Создано новое виртуальное окружение; зависимости из `requirements.lock` и пакет установлены по инструкции README с использованием доступного кэша pip. Двухпроцессная демонстрация завершила 100 RPC и 200 кадров: [манифест](../results/20261207T075919Z-53b1b1d1/manifest.json). Запуск `python -m lab.runner --stand all --fault all --base-port 19201` в этом окружении завершился успешно: [сводка](../results/20261207T075936Z-I07-2e92156d/summary.json), семь сценариев имеют `passed`.
+
+Итоговый эксперимент: [манифест I10](../results/experiments/20261207T072828Z-I10-65e49eab/manifest.json), 43 задания `passed`, 4 370 строк, восемь PNG. Пересборка аналитики сохранила идентичный `summary_stats.csv`: [копия](../results/i11-rebuilt-analytics/summary_stats.csv). Полный pytest: 240 passed, 0 failures, 0 errors, 0 skipped; [JUnit](../results/i11-final-tests.xml).
+
+Wheel собран; `pip check`, `compileall`, `tabnanny`, `ruff check` и `ruff format --check` прошли. [Скрипт](../scripts/check-reproducibility.ps1) выполнен целиком с кодом 0 и повторно запустил 240 тестов без ошибок и пропусков. Настроен [workflow Windows/Linux](../.github/workflows/ci.yml), однако удалённый CI ещё не запускался. Репетиция защиты с преподавателем и согласования E7-5/E7-6 остаются открытыми. Форматирование изменило байтовый хэш исходников после I10; синтаксические деревья ядра при этом не изменились. Сканирование исходных текстов выполнялось по типовым шаблонам и не является гарантией отсутствия любого секрета.

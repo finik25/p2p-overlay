@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+state/
+results/
+.ruff_cache/
+.idea/
+/.ai/
+/docs/Lektsia*.pdf
+/docs/Zadanie-k-kursovoi-rabote_obrazec.docx
+/reports/theory-and-defense-guide.md
+/reports/talk.md
+/reports/slides-outline.md
+/reports/audit-*.md

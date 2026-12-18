@@ -1,0 +1,41 @@
+{
+  "run_id": "20261217T210727Z-defense-relay-b5fdbb9a",
+  "status": "passed",
+  "started_utc": "2026-12-17T21:07:27.453931+00:00",
+  "completed_utc": "2026-12-17T21:10:45.202177+00:00",
+  "source_sha256": "b189c3c2a569f77cf21725303f59578aaac7dd7e0b560d6ecfefcec87827e5d1",
+  "commit": null,
+  "tags": [],
+  "package_version": "0.1.0",
+  "protocol_version": 1,
+  "python": "3.13.1",
+  "openssl": "OpenSSL 3.0.15 3 Sep 2024",
+  "host_background": "The project regression suite ran on the same host during data collection.",
+  "config": {
+    "N": 15,
+    "k": 3,
+    "ALPHA": 3,
+    "R": 3,
+    "relays": 3,
+    "health_interval_s": 2,
+    "missed_heartbeats": 2,
+    "readiness": {
+      "control_lookups": 30,
+      "probes_per_round": 20,
+      "readiness_window_s": 10,
+      "readiness_deadline_s": 65,
+      "max_attempts": 3
+    },
+    "model": "full TCP loopback"
+  },
+  "profile_sha256": "a665ca037742fec56ed710c37fdd980f630f0b930186a215a6e9bed37cf1c396",
+  "row_count": 5,
+  "raw_sha256": "7e567c7a01e4b8575812670ea2f5110b1c760269b940625560340e29dc4a35f8",
+  "trials": [
+    "trials/52202.json",
+    "trials/52203.json",
+    "trials/52204.json",
+    "trials/52205.json",
+    "trials/52206.json"
+  ]
+}

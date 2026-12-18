@@ -1,0 +1,12 @@
+[profile]
+extends = "baseline.toml"
+
+[transport.impairment]
+enabled = true
+delay_ms = 8
+jitter_ms = 3
+drop_rate = 0.1
+virtual_segment_bytes = 1200
+retry_delay_ms = 10
+max_attempts = 8
+seed = 20261209

@@ -1,0 +1,24 @@
+# Local profile. The runner materializes the port, state_dir and seed pin.
+[node]
+NODE_STATE_DIR = "../state/pilot-04"
+LISTEN_HOST = "127.0.0.1"
+LISTEN_PORT = 9204
+LOG_LEVEL = "INFO"
+BOOTSTRAP_PEERS = []
+
+[transport]
+PROTOCOL_VERSION = 1
+MAX_FRAME_PAYLOAD = 65536
+CONNECT_TIMEOUT_MS = 400
+READ_TIMEOUT_MS = 650
+PING_TIMEOUT_MS = 650
+WRITE_TIMEOUT_MS = 650
+max_connections = 64
+max_pending_rpc = 64
+
+[dht]
+first_seed = false
+NODE_ID_BITS = 256
+K_BUCKET_SIZE = 3
+ALPHA = 3
+lookup_timeout_ms = 4000

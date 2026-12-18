@@ -1,8 +1,10 @@
+import os
+import socket
 import tomllib
 
 import pytest
 
-from lab.runner import ROOT
+from lab.runner import ROOT, _ports_available
 from lab.stand import (
     SCHEMES,
     probe_plan,
@@ -11,6 +13,30 @@ from lab.stand import (
     seeds_for,
     stable_window,
 )
+
+
+def test_port_check_releases_closed_listener_with_recent_connection():
+    with socket.socket() as listener:
+        if os.name == "posix":
+            listener.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        listener.bind(("127.0.0.1", 0))
+        listener.listen()
+        address = listener.getsockname()
+        port = address[1]
+        with pytest.raises(OSError):
+            _ports_available([port])
+
+        with socket.create_connection(address, timeout=2) as client:
+            accepted, _ = listener.accept()
+            with accepted:
+                # Close from the server side so TIME_WAIT uses the listener's port.
+                accepted.settimeout(2)
+                accepted.shutdown(socket.SHUT_WR)
+                assert client.recv(1) == b""
+                client.shutdown(socket.SHUT_WR)
+                assert accepted.recv(1) == b""
+
+    _ports_available([port])
 
 
 @pytest.mark.parametrize(

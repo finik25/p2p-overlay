@@ -189,6 +189,9 @@ def close_children(children):
 def _ports_available(ports):
     for port in ports:
         with socket.socket() as sock:
+            if os.name == "posix":
+                # Match asyncio.start_server so TIME_WAIT does not block a restart.
+                sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
             sock.bind(("127.0.0.1", port))
 
 
